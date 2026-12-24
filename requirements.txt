@@ -1,0 +1,4 @@
+# Only the HTTP layer needs these. The core client (app/weather_client.py)
+# and the tests use the Python standard library alone.
+fastapi
+uvicorn[standard]
